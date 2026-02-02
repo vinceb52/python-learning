@@ -1,0 +1,5 @@
+{'nom': '121', 'terminee': True}
+{'nom': '2121', 'terminee': True}
+{'nom': '122345', 'terminee': True}
+{'nom': '122xw<x<q', 'terminee': False}
+{'nom': '123', 'terminee': False}
